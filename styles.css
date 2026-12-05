@@ -509,9 +509,9 @@ main, .top__inner, .footer { padding-inline: var(--pad); }
   flex-wrap: wrap;
   padding-block: 22px;
   border-top: 1px solid var(--line);
-  font-size: 11px;
-  letter-spacing: .08em;
-  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: .01em;
+  text-transform: none;
   color: var(--muted);
 }
 

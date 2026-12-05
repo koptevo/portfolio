@@ -1,0 +1,31 @@
+/* Английская версия: только точечные поправки к общим styles.css */
+
+/* Переключатель языка в шапке */
+.lang {
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 9px;
+  line-height: 1;
+  transition: color .2s ease, border-color .2s ease;
+}
+.lang:hover { color: var(--ink); border-color: var(--ink); }
+
+/* Английские заголовки длиннее — чуть уменьшаем верхнюю границу */
+.hero__title {
+  font-size: clamp(44px, min(12vw, 15.5vh), 168px);
+  line-height: .9;
+}
+
+/* Английские подписи услуг длиннее — даём колонке чуть больше места */
+.row {
+  grid-template-columns: 42px minmax(0, 1.35fr) minmax(0, 1.15fr) auto 22px;
+}
+
+@media (max-width: 700px) {
+  .lang { display: none; }
+  .row { grid-template-columns: 30px 1fr auto; }
+}
